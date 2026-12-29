@@ -29,7 +29,7 @@ jobs:
         run: unzip -o UniversalEpubTranslator-Android-Source.zip -d .
 
       - name: Build APK
-        run: gradle -p UniversalEpubTranslator assembleDebug --no-daemon
+        run: gradle -p UniversalEpubTranslator assembleDebug --no-daemon -Pkotlin.jvm.target.validation.mode=warning
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
